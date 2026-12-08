@@ -11,6 +11,9 @@ __pycache__/
 venv/
 .env
 
+# Other projects (not yet ready)
+Resistance-to-Antibiotics/
+
 # Editor / OS
 .vscode/
 .idea/
