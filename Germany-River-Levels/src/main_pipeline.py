@@ -9,9 +9,18 @@ from . import extract, load, plotting
 RIVER_PROJECT_ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = RIVER_PROJECT_ROOT / "data"
 
-RIVERS = {'RHEIN': 'rhein'}
+#RIVERS = {'RHEIN': 'rhein'}
+RIVERS = {
+    'RHEIN': 'rhein',
+    'ELBE': 'elbe',
+    'DONAU': 'donau',
+    'MOSEL': 'mosel',
+    'BODENSEE': 'bodensee',
+    'OSTSEE': 'ostsee'
+    }
 
 if __name__ == "__main__":
+    # Extraction, simple transform and load.
     if "--extract-new-data=true" in sys.argv:
         if "--station-readings" in sys.argv:
             print('Extracting new station readings')
@@ -31,7 +40,12 @@ if __name__ == "__main__":
         #extract.available_water_bodies()
         # Use older data
         df = load.read_processed(name='example_rhein_stations', in_dir = DATA_DIR)
-        print(df.head(n=5))
+        #print(df.head(n=5))
+        #rivers = load.read_processed(name='example_rhein_stations', in_dir = DATA_DIR)
+        #print(rivers)
+        # Plot
+        RIVER_NAME = 'RHEIN'
+        plotting.plot_map_and_stations(df=df, river_name= RIVER_NAME)
 
 
 

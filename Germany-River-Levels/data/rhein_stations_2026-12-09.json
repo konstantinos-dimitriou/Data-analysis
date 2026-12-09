@@ -5,19 +5,19 @@
         "longitude":9.172858,
         "latitude":47.667889,
         "water_level":260.0,
-        "31_day_mean":258.052294197,
-        "31_day_std":7.5516199602,
-        "retrieved_at":1796815938073
+        "31_day_mean":258.0620573356,
+        "31_day_std":7.536474095,
+        "retrieved_at":1796817287151
     },
     {
         "uuid":"94f6eff1-4f3f-4850-82e0-a086198e9ffd",
         "longname":"BASEL-RHEINHALLE",
         "longitude":7.616666,
         "latitude":47.559486,
-        "water_level":522.0,
-        "31_day_mean":527.2479829673,
-        "31_day_std":35.3636148199,
-        "retrieved_at":1796815938073
+        "water_level":519.0,
+        "31_day_mean":527.2648442752,
+        "31_day_std":35.3461599912,
+        "retrieved_at":1796817287151
     },
     {
         "uuid":"06b978dd-8c4d-48ac-a0c8-2c16681ed281",
@@ -25,19 +25,19 @@
         "longitude":7.529275,
         "latitude":47.711059,
         "water_level":41.1,
-        "31_day_mean":198.3040994624,
-        "31_day_std":0.9011272094,
-        "retrieved_at":1796815938073
+        "31_day_mean":198.3047715054,
+        "31_day_std":0.900153534,
+        "retrieved_at":1796817287151
     },
     {
         "uuid":"9da1ad2b-88db-4cbb-8132-eddfab07d5ba",
         "longname":"BREISACH",
         "longitude":7.57257,
         "latitude":48.043211,
-        "water_level":182.0,
-        "31_day_mean":192.3240336134,
-        "31_day_std":10.5315300064,
-        "retrieved_at":1796815938073
+        "water_level":187.0,
+        "31_day_mean":192.3239247312,
+        "31_day_std":10.5286441873,
+        "retrieved_at":1796817287151
     },
     {
         "uuid":"5389b878-fad5-4f37-bb87-e6cb36b7078b",
@@ -45,9 +45,9 @@
         "longitude":7.682373,
         "latitude":48.257469,
         "water_level":74.0,
-        "31_day_mean":78.069603228,
-        "31_day_std":3.802144673,
-        "retrieved_at":1796815938073
+        "31_day_mean":78.0665546218,
+        "31_day_std":3.8029305138,
+        "retrieved_at":1796817287151
     },
     {
         "uuid":"787e5d63-61e2-48cc-acf0-633e2bf923f2",
@@ -57,7 +57,7 @@
         "water_level":299.0,
         "31_day_mean":299.0,
         "31_day_std":0.0,
-        "retrieved_at":1796815938073
+        "retrieved_at":1796817287151
     },
     {
         "uuid":"23af9b02-5c82-4f6e-acb8-f92a06e5e4da",
@@ -65,29 +65,29 @@
         "longitude":7.807692,
         "latitude":48.56332,
         "water_level":406.0,
-        "31_day_mean":205.5065546218,
-        "31_day_std":26.0844009417,
-        "retrieved_at":1796815938073
+        "31_day_mean":205.497983871,
+        "31_day_std":26.0838852851,
+        "retrieved_at":1796817287151
     },
     {
         "uuid":"b02be240-1364-4c97-8bb6-675d7d842332",
         "longname":"IFFEZHEIM",
         "longitude":8.116902,
         "latitude":48.852149,
-        "water_level":624.0,
-        "31_day_mean":167.2937815126,
-        "31_day_std":64.6690536084,
-        "retrieved_at":1796815938073
+        "water_level":632.0,
+        "31_day_mean":167.3088037634,
+        "31_day_std":64.6292833942,
+        "retrieved_at":1796817287151
     },
     {
         "uuid":"6b774802-fcb5-49ae-8ecb-ecaf1a278b1c",
         "longname":"PLITTERSDORF",
         "longitude":8.135927,
         "latitude":48.885967,
-        "water_level":603.0,
-        "31_day_mean":330.75,
-        "31_day_std":63.9277060173,
-        "retrieved_at":1796815938073
+        "water_level":610.0,
+        "31_day_mean":330.7735215054,
+        "31_day_std":63.8990783945,
+        "retrieved_at":1796817287151
     },
     {
         "uuid":"b6c6d5c8-e2d5-4469-8dd8-fa972ef7eaea",
@@ -95,19 +95,19 @@
         "longitude":8.305564,
         "latitude":49.038977,
         "water_level":579.0,
-        "31_day_mean":415.0702284946,
-        "31_day_std":67.8726001875,
-        "retrieved_at":1796815938073
+        "31_day_mean":415.0940860215,
+        "31_day_std":67.8435562131,
+        "retrieved_at":1796817287151
     },
     {
         "uuid":"88e972e1-88a0-4eb9-847c-0925e5999a46",
         "longname":"PHILIPPSBURG",
         "longitude":8.428827,
         "latitude":49.255274,
-        "water_level":276.0,
-        "31_day_mean":314.4403361345,
-        "31_day_std":67.6290943657,
-        "retrieved_at":1796815938073
+        "water_level":275.0,
+        "31_day_mean":314.4502688172,
+        "31_day_std":67.5965705455,
+        "retrieved_at":1796817287151
     },
     {
         "uuid":"2cb8ae5b-c5c9-4fa8-bac0-bb724f2754f4",
@@ -115,19 +115,19 @@
         "longitude":8.448705,
         "latitude":49.323807,
         "water_level":619.0,
-        "31_day_mean":274.2786554622,
-        "31_day_std":69.4513468157,
-        "retrieved_at":1796815938073
+        "31_day_mean":274.2893145161,
+        "31_day_std":69.4190584835,
+        "retrieved_at":1796817287151
     },
     {
         "uuid":"57090802-c51a-4d09-8340-b4453cd0e1f5",
         "longname":"MANNHEIM",
         "longitude":8.455165,
         "latitude":49.48394,
-        "water_level":153.0,
-        "31_day_mean":188.6265546218,
-        "31_day_std":71.9663349297,
-        "retrieved_at":1796815938073
+        "water_level":154.0,
+        "31_day_mean":188.6401209677,
+        "31_day_std":71.9314135734,
+        "retrieved_at":1796817287151
     },
     {
         "uuid":"844a620f-f3b8-4b6b-8e3c-783ae2aa232a",
@@ -135,9 +135,9 @@
         "longitude":8.377519,
         "latitude":49.631837,
         "water_level":656.0,
-        "31_day_mean":97.04,
-        "31_day_std":65.8746752907,
-        "retrieved_at":1796815938073
+        "31_day_mean":97.0527553763,
+        "31_day_std":65.8415483175,
+        "retrieved_at":1796817287151
     },
     {
         "uuid":"d28e7ed1-3317-41c5-bec6-725369ed1171",
@@ -145,9 +145,9 @@
         "longitude":8.352376,
         "latitude":49.864981,
         "water_level":130.0,
-        "31_day_mean":166.9391596639,
-        "31_day_std":67.042353765,
-        "retrieved_at":1796815938073
+        "31_day_mean":166.9502688172,
+        "31_day_std":67.0088985431,
+        "retrieved_at":1796817287151
     },
     {
         "uuid":"f6be7857-56b3-4db3-84e5-89e0c45985ed",
@@ -155,19 +155,19 @@
         "longitude":8.342776,
         "latitude":49.93565,
         "water_level":200.0,
-        "31_day_mean":237.976798924,
-        "31_day_std":63.1372148909,
-        "retrieved_at":1796815938073
+        "31_day_mean":237.985210084,
+        "31_day_std":63.107122101,
+        "retrieved_at":1796817287151
     },
     {
         "uuid":"a37a9aa3-45e9-4d90-9df6-109f3a28a5af",
         "longname":"MAINZ",
         "longitude":8.275319,
         "latitude":50.003995,
-        "water_level":744.0,
-        "31_day_mean":209.3353494624,
-        "31_day_std":61.2487237287,
-        "retrieved_at":1796815938073
+        "water_level":749.0,
+        "31_day_mean":209.3555107527,
+        "31_day_std":61.2262147118,
+        "retrieved_at":1796817287151
     },
     {
         "uuid":"665be0fe-5e38-43f6-8b04-02a93bdbeeb4",
@@ -175,19 +175,19 @@
         "longitude":8.030048,
         "latitude":50.002866,
         "water_level":87.0,
-        "31_day_mean":118.001344086,
-        "31_day_std":51.0278816342,
-        "retrieved_at":1796815938073
+        "31_day_mean":118.0184811828,
+        "31_day_std":51.0092230366,
+        "retrieved_at":1796817287151
     },
     {
         "uuid":"0309cd61-90c9-470e-99d4-2ee4fb2c5f84",
         "longname":"BINGEN",
         "longitude":7.899668,
         "latitude":49.970342,
-        "water_level":96.0,
-        "31_day_mean":126.3629032258,
-        "31_day_std":53.0932905429,
-        "retrieved_at":1796815938073
+        "water_level":97.0,
+        "31_day_mean":126.3837365591,
+        "31_day_std":53.069587337,
+        "retrieved_at":1796817287151
     },
     {
         "uuid":"1d26e504-7f9e-480a-b52c-5932be6549ab",
@@ -195,9 +195,9 @@
         "longitude":7.764962,
         "latitude":50.085438,
         "water_level":769.0,
-        "31_day_mean":115.7489919355,
-        "31_day_std":66.7855957322,
-        "retrieved_at":1796815938073
+        "31_day_mean":115.7698252688,
+        "31_day_std":66.7631995707,
+        "retrieved_at":1796817287151
     },
     {
         "uuid":"550eb7e9-172e-48e4-ae1e-d1b761b42223",
@@ -205,9 +205,9 @@
         "longitude":7.712615,
         "latitude":50.152557,
         "water_level":169.0,
-        "31_day_mean":212.9549579832,
-        "31_day_std":75.9622511912,
-        "retrieved_at":1796815938073
+        "31_day_mean":212.9650537634,
+        "31_day_std":75.9272415227,
+        "retrieved_at":1796817287151
     },
     {
         "uuid":"2ff6379d-d168-4022-8da0-16846d45ef9b",
@@ -215,49 +215,49 @@
         "longitude":7.592132,
         "latitude":50.232914,
         "water_level":95.0,
-        "31_day_mean":139.7458823529,
-        "31_day_std":78.6404523265,
-        "retrieved_at":1796815938073
+        "31_day_mean":139.7584005376,
+        "31_day_std":78.6014503469,
+        "retrieved_at":1796817287151
     },
     {
         "uuid":"d6dc44d1-63ac-4871-b175-60ac4040069a",
         "longname":"BRAUBACH",
         "longitude":7.645667,
         "latitude":50.270501,
-        "water_level":114.0,
-        "31_day_mean":157.2877310924,
-        "31_day_std":73.484083025,
-        "retrieved_at":1796815938073
+        "water_level":113.0,
+        "31_day_mean":157.2960349462,
+        "31_day_std":73.4513437377,
+        "retrieved_at":1796817287151
     },
     {
         "uuid":"4c7d796a-39f2-4f26-97a9-3aad01713e29",
         "longname":"KOBLENZ",
         "longitude":7.604741,
         "latitude":50.35864,
-        "water_level":85.0,
-        "31_day_mean":132.3114919355,
-        "31_day_std":76.3857266947,
-        "retrieved_at":1796815938073
+        "water_level":84.0,
+        "31_day_mean":132.3363575269,
+        "31_day_std":76.3579370902,
+        "retrieved_at":1796817287151
     },
     {
         "uuid":"dc407f1e-e25f-4995-9feb-5bacc8658149",
         "longname":"NEUWIED STADT",
         "longitude":7.457453,
         "latitude":50.424277,
-        "water_level":59.0,
-        "31_day_mean":118.2654569892,
-        "31_day_std":92.3470296146,
-        "retrieved_at":1796815938073
+        "water_level":57.0,
+        "31_day_mean":118.2909946237,
+        "31_day_std":92.3195619149,
+        "retrieved_at":1796817287151
     },
     {
         "uuid":"5735892a-ec65-4b29-97c5-50939aa9584e",
         "longname":"ANDERNACH",
         "longitude":7.392056,
         "latitude":50.44339,
-        "water_level":905.0,
-        "31_day_mean":154.6202956989,
-        "31_day_std":92.2025372591,
-        "retrieved_at":1796815938073
+        "water_level":910.0,
+        "31_day_mean":154.6495295699,
+        "31_day_std":92.1704549161,
+        "retrieved_at":1796817287151
     },
     {
         "uuid":"b45359df-c020-4314-adb1-d1921db642da",
@@ -265,9 +265,9 @@
         "longitude":7.210222,
         "latitude":50.61369,
         "water_level":70.0,
-        "31_day_mean":124.0228494624,
-        "31_day_std":85.0541902321,
-        "retrieved_at":1796815938073
+        "31_day_mean":124.0473790323,
+        "31_day_std":85.0280671793,
+        "retrieved_at":1796817287151
     },
     {
         "uuid":"593647aa-9fea-43ec-a7d6-6476a76ae868",
@@ -275,9 +275,9 @@
         "longitude":7.108045,
         "latitude":50.736398,
         "water_level":894.0,
-        "31_day_mean":194.9737903226,
-        "31_day_std":84.8466574428,
-        "retrieved_at":1796815938073
+        "31_day_mean":194.9966397849,
+        "31_day_std":84.8232209494,
+        "retrieved_at":1796817287151
     },
     {
         "uuid":"a6ee8177-107b-47dd-bcfd-30960ccc6e9c",
@@ -285,19 +285,19 @@
         "longitude":6.9633,
         "latitude":50.936949,
         "water_level":943.0,
-        "31_day_mean":193.7590725806,
-        "31_day_std":94.8244450542,
-        "retrieved_at":1796815938073
+        "31_day_mean":193.7856182796,
+        "31_day_std":94.798881716,
+        "retrieved_at":1796817287151
     },
     {
         "uuid":"8f7e5f92-1153-4f93-acba-ca48670c8ca9",
         "longname":"D\u00dcSSELDORF",
         "longitude":6.769891,
         "latitude":51.225498,
-        "water_level":986.0,
-        "31_day_mean":146.2268145161,
-        "31_day_std":94.8212398647,
-        "retrieved_at":1796815938073
+        "water_level":980.0,
+        "31_day_mean":146.2536962366,
+        "31_day_std":94.7962121346,
+        "retrieved_at":1796817287151
     },
     {
         "uuid":"c0f51e35-d0e8-4318-afaf-c5fcbc29f4c1",
@@ -305,9 +305,9 @@
         "longitude":6.727927,
         "latitude":51.455345,
         "water_level":1050.0,
-        "31_day_mean":286.2264784946,
-        "31_day_std":102.3604199923,
-        "retrieved_at":1796815938073
+        "31_day_mean":286.2550403226,
+        "31_day_std":102.3342511879,
+        "retrieved_at":1796817287151
     },
     {
         "uuid":"f33c3cc9-dc4b-4b77-baa9-5a5f10704398",
@@ -315,9 +315,9 @@
         "longitude":6.60682,
         "latitude":51.646143,
         "water_level":1050.0,
-        "31_day_mean":230.2883064516,
-        "31_day_std":107.9008829849,
-        "retrieved_at":1796815938073
+        "31_day_mean":230.3205645161,
+        "31_day_std":107.8720782736,
+        "retrieved_at":1796817287151
     },
     {
         "uuid":"2f025389-fac8-4557-94d3-7d0428878c86",
@@ -325,38 +325,38 @@
         "longitude":6.395692,
         "latitude":51.756953,
         "water_level":1060.0,
-        "31_day_mean":171.1521666107,
-        "31_day_std":106.9767901237,
-        "retrieved_at":1796815938073
+        "31_day_mean":171.182062479,
+        "31_day_std":106.9503221688,
+        "retrieved_at":1796817287151
     },
     {
         "uuid":"9598e4cb-0849-401e-bba0-689234b27644",
         "longname":"EMMERICH",
         "longitude":6.245594,
         "latitude":51.829252,
-        "water_level":1050.0,
-        "31_day_mean":123.970094086,
-        "31_day_std":96.4536939247,
-        "retrieved_at":1796815938073
+        "water_level":1060.0,
+        "31_day_mean":123.9966397849,
+        "31_day_std":96.4301566667,
+        "retrieved_at":1796817287151
     },
     {
         "uuid":"efe13a3d-f239-4655-9c13-4ac56dfa4478",
         "longname":"LOBITH",
         "longitude":6.112447,
         "latitude":51.849827,
-        "water_level":732.0,
-        "31_day_mean":843.5144521622,
-        "31_day_std":2574.1127851829,
-        "retrieved_at":1796815938073
+        "water_level":729.0,
+        "31_day_mean":843.5563522294,
+        "31_day_std":2574.110183891,
+        "retrieved_at":1796817287151
     },
     {
         "uuid":"3046493f-971f-4d22-9f29-7ef8e3b645a4",
         "longname":"PANNERDENSE KOP",
         "longitude":6.040078,
         "latitude":51.869724,
-        "water_level":700.0,
-        "31_day_mean":743.1346929628,
-        "31_day_std":104.5128300295,
-        "retrieved_at":1796815938073
+        "water_level":701.0,
+        "31_day_mean":743.1777229942,
+        "31_day_std":104.4759019692,
+        "retrieved_at":1796817287151
     }
 ]
