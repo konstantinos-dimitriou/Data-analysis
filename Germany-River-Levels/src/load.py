@@ -1,13 +1,18 @@
 import os
 import pandas as pd
+import json
 
-
-def save_processed(df, name, out_dir):
-    """Write a DataFrame that was actually used in an analysis to data/processed."""
+def save_processed(data, name, out_dir):
     os.makedirs(out_dir, exist_ok=True)
-    #path = os.path.join(out_dir, f"{name}.csv")
-    path = os.path.join(out_dir, "rhein_stations.json")
-    df.to_json(path, orient='records', indent=4)
+    #path = os.path.join(out_dir, name)
+    path = os.path.join(out_dir, f"{name}.json")
+    if isinstance(data, pd.DataFrame):
+        data.to_json(path, orient="records", indent=4)
+    else:
+        with open(path, "w", encoding="utf-8") as file:
+            json.dump(data, file, indent=4, ensure_ascii=False)
+            print('Saved river list')
+    #df.to_json(f'{path}.json', orient='records', indent=4)
     return path
 
 
