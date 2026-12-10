@@ -14,6 +14,11 @@ venv/
 # Other projects (not yet ready)
 Resistance-to-Antibiotics/
 
+# Project specific data
+Germany-River-Levels/data/raw/
+Germany-River-Levels/data/processed/
+
+
 # Editor / OS
 .vscode/
 .idea/
