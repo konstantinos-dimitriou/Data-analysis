@@ -1,0 +1,12 @@
+name: Germany-River-Levels
+channels:
+  - conda-forge
+dependencies:
+  - python=3.13
+  - basemap
+  - matplotlib
+  - pandas
+  - requests
+  - basemap-data-hires
+  - pytest
+

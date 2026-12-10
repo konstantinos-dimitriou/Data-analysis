@@ -47,7 +47,7 @@ def test_how_many_stations_respond():
                 responding += 1
             else:
                 print(f"No response: {water['shortname']} / {station['longname']}")
-            extract.time.sleep(0.2)
+            extract.time.sleep(0.2)     # good manners
 
     print(f"{responding} of {total} stations responded")
     assert responding > 0

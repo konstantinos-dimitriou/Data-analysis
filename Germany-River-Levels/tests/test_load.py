@@ -15,7 +15,7 @@ def write_raw_file(folder, first_day, n_days, value):
     ]
     raw = {
         "river": "magic_river",
-        "retrieved_at": "2025-04-01T12:00:00+02:00",
+        "retrieved_at": "2025-03-14T12:00:00+02:00",
         "stations": [{"uuid": "magic-1", "longname": "MAGIC",
                       "past_station_readings": readings}],
     }
