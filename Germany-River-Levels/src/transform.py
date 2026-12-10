@@ -1,5 +1,4 @@
 import json
-import os
 import pandas as pd
 
 
@@ -50,11 +49,6 @@ def transform_to_datetime(df_daily_levels):
     return df_daily_levels
 
 
-
-
-
-
-
 def transform_raw_files_old(raw_dir):
     rows = []
     for path in sorted(raw_dir.rglob("*_stations_raw_*.json")):
@@ -85,3 +79,4 @@ def transform_raw_files_old(raw_dir):
                 "retrieved_at": pd.Timestamp(current["timestamp"]).value // 1_000_000,
             })
     return rows
+

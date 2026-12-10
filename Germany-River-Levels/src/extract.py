@@ -2,8 +2,6 @@ import requests
 import pandas as pd
 import time
 
-# Total number of API requests = 37 for RHEIN.
-# 1 for initial request, and 1 for the history of each of 36 stations
 
 def extract_from_API(river_name_url='RHEIN'):
     base_url = "https://www.pegelonline.wsv.de/webservices/rest-api/v2"
@@ -16,12 +14,10 @@ def extract_from_API(river_name_url='RHEIN'):
     )
 
     print(f'Extracting river stations and base info for: {river_name_url}')
-
     response = requests.get(url_river)
     stations = response.json()
 
     print(f'Extracting individual station readings for: {river_name_url}')
-
     for station in stations:
         station_uuid = station['uuid']
 
@@ -54,3 +50,4 @@ def available_water_bodies_list():
 
     waters_list = response.json()
     return waters_list
+

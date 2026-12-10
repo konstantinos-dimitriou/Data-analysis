@@ -2,9 +2,6 @@ import sys
 from pathlib import Path
 import pandas as pd
 import sqlite3
-
-
-#from . import extract, transform, load, analysis, plotting
 from . import extract, transform, load, plotting
 
 DATE_TODAY = pd.Timestamp.now(tz="Europe/Berlin").strftime("%Y-%m-%d")
@@ -13,7 +10,6 @@ RIVER_PROJECT_ROOT = Path(__file__).resolve().parent.parent
 RAW_DATA_DIR = RIVER_PROJECT_ROOT / "data" / "raw" / f"{DATE_TODAY}"
 PROCESSED_DATA_DIR = RIVER_PROJECT_ROOT / "data" / "processed"
 OUTPUT_DIR = RIVER_PROJECT_ROOT / "outputs"
-
 
 RIVERS = {
     'RHEIN': 'rhein',
@@ -26,7 +22,6 @@ RIVERS = {
     'ODER': 'oder',
     'WESER': 'weser'
     }
-#RIVERS = {'RHEIN': 'rhein'} # For debugging
 
 
 if __name__ == "__main__":
@@ -61,6 +56,7 @@ if __name__ == "__main__":
         df_stations = pd.read_sql_query("SELECT * FROM stations", db_connection)
         df_daily_levels = pd.read_sql_query("SELECT * FROM daily_levels", db_connection)
         db_connection.close() # Close connection after getting reads
+
         print('Adjusting datetime')
         df_daily_levels = transform.transform_to_datetime(df_daily_levels)
 
@@ -71,30 +67,4 @@ if __name__ == "__main__":
                                         df_daily_levels=df_daily_levels, 
                                         river_name= river_name,
                                         out_dir=OUTPUT_DIR)
-
-        # Explore
-        #print(df_stations.describe())
-        #print(df_stations.info())
-
-        #print(df_daily_levels.describe())
-        #print(df_daily_levels.info())
-        #print('#################################################################################')
-        #print(df_daily_levels.iloc[0])
-        #print(df_daily_levels[['uuid'=='e020e651-e422-46d3-ae28-34887c5a4a8e']])
-        #print(123123123123123123123)
-        #print(df_daily_levels.loc[df_daily_levels['uuid'] == 'e020e651-e422-46d3-ae28-34887c5a4a8e'])
-
-
-        #extract.available_water_bodies()
-        # Use older data
-        #df = load.read_processed(name='example_rhein_stations', in_dir = PROCESSED_DATA_DIR)
-        #print(df.head(n=5))
-        #rivers = load.read_processed(name='example_rhein_stations', in_dir = DATA_DIR)
-        #print(rivers)
-        # Plot
-        #RIVER_NAME = 'RHEIN'
-        #plotting.plot_map_and_stations(df=df, river_name= RIVER_NAME)
-
-
-
 

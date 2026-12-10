@@ -62,3 +62,4 @@ def plot_map_and_stations(df_stations, df_daily_levels, river_name, out_dir):
     ax.set_title(f"{river_name} Stations, {latest_date}")
     fig.savefig(out_dir / f"{river_name}_{latest_date}.png")
     plt.close(fig)
+
