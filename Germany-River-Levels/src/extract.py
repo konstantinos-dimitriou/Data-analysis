@@ -37,7 +37,7 @@ def extract_from_API(river_name_url='RHEIN'):
         #response = requests.get(url_history)
         #station['Past_station_readings'] = response.json()
 
-        time.sleep(0.2)
+        time.sleep(0.2) # just good manners
 
     return {
         'river': river_name_url,

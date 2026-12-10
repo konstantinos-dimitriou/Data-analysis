@@ -12,6 +12,7 @@ DATE_TODAY = pd.Timestamp.now(tz="Europe/Berlin").strftime("%Y-%m-%d")
 RIVER_PROJECT_ROOT = Path(__file__).resolve().parent.parent
 RAW_DATA_DIR = RIVER_PROJECT_ROOT / "data" / "raw" / f"{DATE_TODAY}"
 PROCESSED_DATA_DIR = RIVER_PROJECT_ROOT / "data" / "processed"
+OUTPUT_DIR = RIVER_PROJECT_ROOT / "output"
 
 
 RIVERS = {
@@ -19,10 +20,13 @@ RIVERS = {
     'ELBE': 'elbe',
     'DONAU': 'donau',
     'MOSEL': 'mosel',
-    'BODENSEE': 'bodensee',
-    'OSTSEE': 'ostsee'
+    'OSTSEE': 'ostsee',
+    'MAIN': 'main',
+    'NORDSEE': 'nordsee',
+    'ODER': 'oder',
+    'WESER': 'weser'
     }
-RIVERS = {'RHEIN': 'rhein'} # For debugging
+#RIVERS = {'RHEIN': 'rhein'} # For debugging
 
 
 if __name__ == "__main__":
@@ -57,24 +61,25 @@ if __name__ == "__main__":
         df_stations = pd.read_sql_query("SELECT * FROM stations", db_connection)
         df_daily_levels = pd.read_sql_query("SELECT * FROM daily_levels", db_connection)
         db_connection.close() # Close connection after getting reads
-
-        # Turn str from database into datetime64
-        #df_daily_levels["retrieved_at"] = pd.to_datetime(df_daily_levels["retrieved_at"],
-        #                                                utc=True,
-        #                                                format="ISO8601"
-        #                                                ).dt.tz_convert("Europe/Berlin")
-        #df_daily_levels["date"] = pd.to_datetime(df_daily_levels["date"], format="%Y-%m-%d")
+        print('Adjusting datetime')
         df_daily_levels = transform.transform_to_datetime(df_daily_levels)
 
+        print('Plotting')
+        # Plot and save
+        for river_name in RIVERS.keys():
+            plotting.plot_map_and_stations(df_stations=df_stations, 
+                                        df_daily_levels=df_daily_levels, 
+                                        river_name= river_name,
+                                        out_dir=OUTPUT_DIR)
 
         # Explore
         #print(df_stations.describe())
         #print(df_stations.info())
 
-        print(df_daily_levels.describe())
-        print(df_daily_levels.info())
-        print('#################################################################################')
-        print(df_daily_levels.iloc[0])
+        #print(df_daily_levels.describe())
+        #print(df_daily_levels.info())
+        #print('#################################################################################')
+        #print(df_daily_levels.iloc[0])
         #print(df_daily_levels[['uuid'=='e020e651-e422-46d3-ae28-34887c5a4a8e']])
         #print(123123123123123123123)
         #print(df_daily_levels.loc[df_daily_levels['uuid'] == 'e020e651-e422-46d3-ae28-34887c5a4a8e'])
