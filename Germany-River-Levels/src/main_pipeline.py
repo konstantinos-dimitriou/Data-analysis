@@ -12,7 +12,7 @@ DATE_TODAY = pd.Timestamp.now(tz="Europe/Berlin").strftime("%Y-%m-%d")
 RIVER_PROJECT_ROOT = Path(__file__).resolve().parent.parent
 RAW_DATA_DIR = RIVER_PROJECT_ROOT / "data" / "raw" / f"{DATE_TODAY}"
 PROCESSED_DATA_DIR = RIVER_PROJECT_ROOT / "data" / "processed"
-OUTPUT_DIR = RIVER_PROJECT_ROOT / "output"
+OUTPUT_DIR = RIVER_PROJECT_ROOT / "outputs"
 
 
 RIVERS = {
