@@ -11,6 +11,19 @@ This project collects water-level data for German rivers, as well as some lake a
 
 The history grows with each fetch. To avoid gaps, fetch at least every 30 days.
 
+## Sample Plots
+
+<table>
+  <tr>
+    <td><img src="sample_plots/RHEIN_2026-12-10.png" alt="Rhine readings" width="300"></td>
+    <td><img src="sample_plots/ELBE_2026-12-10.png" alt="Elbe readings" width="300"></td>
+    <td><img src="sample_plots/OSTSEE_2026-12-10.png" alt="Baltic Sea readings" width="300"></td>
+  </tr>
+</table>
+
+More plots can be found in the `sample_plots` folder.
+
+
 ## Project Structure
 
 ```
@@ -28,6 +41,7 @@ Germany-River-Levels/
 │   └── processed/          — rivers.db (not in Git)
 ├── outputs/                — maps produced by the pipeline
 ├── sample_plots/           — example maps
+├── environment.yml         — mamba/conda environment
 └── pyproject.toml          — pytest configuration
 ```
 
@@ -74,7 +88,16 @@ python -m src.main_pipeline --extract-new-data --rivers-list
 
 The water bodies to process are set in `RIVERS` in `main_pipeline.py`.
 
+### Run with Example Data
+
+You can test the pipeline without making any requests to the PEGELONLINE REST API by using the included example data:
+
+```bash
+python -m src.main_pipeline --use-example-data
+```
+
 ## Test
+Run from the `Germany-River-Levels` folder:
 
 ```bash
 pytest -v
