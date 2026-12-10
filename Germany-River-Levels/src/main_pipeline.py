@@ -1,6 +1,7 @@
 import sys
 from pathlib import Path
 import pandas as pd
+import sqlite3
 
 
 #from . import extract, transform, load, analysis, plotting
@@ -43,9 +44,40 @@ if __name__ == "__main__":
         sys.exit()
     else:
         # Transform raw data and Load to database
+        print('Build db')
         db_path = PROCESSED_DATA_DIR / "rivers.db"
         load.create_database(db_path)
-        load.save_to_database(transform.transform_raw_files(RAW_DATA_DIR), db_path)
+
+        print('Save transformed raw data to db')
+        station_rows, daily_rows = transform.transform_raw_files(RAW_DATA_DIR)
+        load.save_to_database(station_rows, daily_rows, db_path)
+
+        print('Connect to db')
+        db_connection = sqlite3.connect(db_path)
+        df_stations = pd.read_sql_query("SELECT * FROM stations", db_connection)
+        df_daily_levels = pd.read_sql_query("SELECT * FROM daily_levels", db_connection)
+        db_connection.close() # Close connection after getting reads
+
+        # Turn str from database into datetime64
+        #df_daily_levels["retrieved_at"] = pd.to_datetime(df_daily_levels["retrieved_at"],
+        #                                                utc=True,
+        #                                                format="ISO8601"
+        #                                                ).dt.tz_convert("Europe/Berlin")
+        #df_daily_levels["date"] = pd.to_datetime(df_daily_levels["date"], format="%Y-%m-%d")
+        df_daily_levels = transform.transform_to_datetime(df_daily_levels)
+
+
+        # Explore
+        #print(df_stations.describe())
+        #print(df_stations.info())
+
+        print(df_daily_levels.describe())
+        print(df_daily_levels.info())
+        print('#################################################################################')
+        print(df_daily_levels.iloc[0])
+        #print(df_daily_levels[['uuid'=='e020e651-e422-46d3-ae28-34887c5a4a8e']])
+        #print(123123123123123123123)
+        #print(df_daily_levels.loc[df_daily_levels['uuid'] == 'e020e651-e422-46d3-ae28-34887c5a4a8e'])
 
 
         #extract.available_water_bodies()

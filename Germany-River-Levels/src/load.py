@@ -4,8 +4,55 @@ import json
 import sqlite3
 from contextlib import closing
 
-
 def create_database(db_path):
+    db_path.parent.mkdir(parents=True, exist_ok=True)
+    with closing(sqlite3.connect(db_path)) as con, con:
+        con.execute("""
+            CREATE TABLE IF NOT EXISTS stations (
+                uuid TEXT PRIMARY KEY,
+                river TEXT,
+                longname TEXT,
+                longitude REAL,
+                latitude REAL
+            )
+        """)
+        con.execute("""
+            CREATE TABLE IF NOT EXISTS daily_levels (
+                uuid TEXT REFERENCES stations (uuid),
+                date TEXT,
+                average REAL,
+                n_readings INTEGER,
+                retrieved_at TEXT,
+                PRIMARY KEY (uuid, date)
+            )
+        """)
+
+
+def save_to_database(station_rows, daily_rows, db_path):
+    with closing(sqlite3.connect(db_path)) as con, con:
+        con.executemany("""
+            INSERT OR REPLACE INTO stations (
+                uuid, river, longname, longitude, latitude
+            )
+            VALUES (:uuid, :river, :longname, :longitude, :latitude)
+        """, station_rows)
+
+        # Only overwrite a day if the new data is at least as complete
+        con.executemany("""
+            INSERT INTO daily_levels (
+                uuid, date, average, n_readings, retrieved_at
+            )
+            VALUES (:uuid, :date, :average, :n_readings, :retrieved_at)
+            ON CONFLICT (uuid, date) DO UPDATE SET
+                average = excluded.average,
+                n_readings = excluded.n_readings,
+                retrieved_at = excluded.retrieved_at
+            WHERE excluded.n_readings >= daily_levels.n_readings
+        """, daily_rows)
+
+
+
+def create_database_old(db_path):
     db_path.parent.mkdir(parents=True, exist_ok=True)
     with closing(sqlite3.connect(db_path)) as con, con:
         con.execute("""
@@ -21,7 +68,7 @@ def create_database(db_path):
         # So new entries are written in once the date retrieved at changes.
 
 
-def save_to_database(rows, db_path):
+def save_to_database_old(rows, db_path):
     with closing(sqlite3.connect(db_path)) as con, con:
         con.executemany("""
             INSERT OR REPLACE INTO stations VALUES (
@@ -40,7 +87,6 @@ def save_raw(data, name, out_dir):
     else:
         with open(path, "w", encoding="utf-8") as file:
             json.dump(data, file, indent=4, ensure_ascii=False)
-            print('Saved river list')
     #df.to_json(f'{path}.json', orient='records', indent=4)
     return path
 
