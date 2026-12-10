@@ -7,7 +7,7 @@ from . import extract, transform, load, plotting
 DATE_TODAY = pd.Timestamp.now(tz="Europe/Berlin").strftime("%Y-%m-%d")
 
 RIVER_PROJECT_ROOT = Path(__file__).resolve().parent.parent
-RAW_DATA_DIR = RIVER_PROJECT_ROOT / "data" / "raw" / f"{DATE_TODAY}"
+RAW_DATA_DIR = RIVER_PROJECT_ROOT / "data" / "raw"
 PROCESSED_DATA_DIR = RIVER_PROJECT_ROOT / "data" / "processed"
 OUTPUT_DIR = RIVER_PROJECT_ROOT / "outputs"
 

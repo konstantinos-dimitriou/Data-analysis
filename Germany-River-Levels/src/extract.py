@@ -15,7 +15,12 @@ def extract_from_API(river_name_url='RHEIN'):
 
     print(f'Extracting river stations and base info for: {river_name_url}')
     response = requests.get(url_river)
-    stations = response.json()
+    if response.ok:
+        stations = response.json()
+    else:
+        print(f"No readings for {river_name_url}: {response.status_code}")
+        station = []
+    #stations = response.json()
 
     print(f'Extracting individual station readings for: {river_name_url}')
     for station in stations:
